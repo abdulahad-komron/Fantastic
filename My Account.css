@@ -1,0 +1,444 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Montserrat, Arial, sans-serif;
+  background-color: white;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+ul {
+  list-style: none;
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  background-color: white;
+  padding: 30px 160px 0;
+  width: 1200px;
+  margin: auto;
+}
+
+.header-top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  width: 100%;
+  margin: 30px auto 0;
+  border: none;
+  height: 1px;
+  background: #e3e3e3;
+}
+
+.nav {
+  margin-top: 25px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.menu-item {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-link:hover {
+  color: #d93a3a;
+}
+
+.menu-link-active {
+  color: #d93a3a;
+}
+
+.menu-details {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 160px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  padding: 10px 0;
+  text-align: left;
+  z-index: 10;
+}
+
+.dropdown-empty {
+  height: 60px;
+}
+
+.dropdown-link {
+  display: block;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dropdown-link:hover {
+  color: #d93a3a;
+}
+
+.header-img {
+  background-image: url(img/95201a1782ea69ab717e46995ce6eb41248fcc71\ \(1\).png);
+  background-size: cover;
+  background-position: center;
+  width:100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: white;
+}
+.header-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: white;
+}
+.login {
+  display: flex;
+  justify-content: center;
+  padding: 80px;
+}
+
+.login-form {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-label {
+  font-size: 18px;
+  color: #1d2130;
+  margin-bottom: 15px;
+}
+
+.login-star {
+  color: #e04f5a;
+}
+
+.login-input {
+  width: 100%;
+  height: 70px;
+  border: 2px solid #e04f5a;
+  padding: 0 20px;
+  font-size: 13px;
+  font-family: Montserrat, Arial, sans-serif;
+  margin-bottom: 40px;
+  box-sizing: border-box;
+}
+
+.login-pass {
+  position: relative;
+}
+
+.login-eye {
+  position: absolute;
+  top: 23px;
+  right: 20px;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.login-check {
+  width: 18px;
+  height: 18px;
+}
+
+.login-check-text {
+  font-size: 14px;
+  color: #555555;
+}
+
+.login-button {
+  height: 70px;
+  background-color: #e04f5a;
+  border: none;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 40px;
+}
+
+.login-forgot {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e04f5a;
+}
+.popular {
+  background: black;
+  padding: 50px 0;
+  color: #ffffff;
+}
+
+.popular-inner {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.popular-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.popular-list {
+  display: flex;
+  gap: 20px;
+}
+
+.popular-item {
+  width: 285px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.popular-img {
+  width: 30px;
+  height:30px;
+  border-radius: 30px;
+}
+
+.popular-text {
+  font-size: 14px;
+  width: 210px;
+}
+.footer {
+  padding: 80px 0 40px;
+}
+
+.footer-inner {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-left {
+  width: 720px;
+}
+
+.footer-columns {
+  display: flex;
+}
+
+.footer-col {
+  width: 240px;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.footer-link {
+  display: block;
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 15px;
+}
+
+.footer-link:hover {
+  color: #d93a3a;
+}
+
+.footer-shipping {
+  margin-top: 45px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #555555;
+}
+
+.footer-contact {
+  width: 420px;
+}
+
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px 20px;
+  margin-top: 40px;
+}
+
+.contact-item {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.copyright {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaaaaa;
+}
+@media (max-width: 900px){
+
+    .header{
+        width: 100%;
+        
+        padding: 15px 10px 0;
+        margin: 0;
+    }
+
+    .header-top{
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .menu{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .menu-item{
+        padding-bottom: 0;
+    }
+
+    .header-img{
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        font-size: 18px;
+    }
+
+    .login{
+        padding: 50px 20px;
+    }
+
+    .login-form{
+        width: 100%;
+    }
+
+    .login-input{
+        height: 50px;
+        margin-bottom: 30px;
+    }
+
+    .login-eye{
+        top: 13px;
+    }
+
+    .login-remember{
+        margin-bottom: 30px;
+    }
+
+    .login-button{
+        height: 50px;
+        margin-bottom: 30px;
+    }
+
+    .popular-inner{
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .popular-list{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .popular-item{
+        width: 100%;
+    }
+
+    .popular-text{
+        width: auto;
+    }
+
+    .footer-inner{
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .footer-left{
+        width: 100%;
+    }
+
+    .footer-columns{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-col{
+        width: 100%;
+    }
+
+    .footer-contact{
+        width: 100%;
+    }
+
+    .contact-list{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-item{
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #26292b;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  width: 790px;
+  border-bottom: 4px solid #e8372c;
+}
+
+.search-input {
+  flex-grow: 10;
+  border: none;
+  outline: none;
+background: #26292b;
+  color: white;
+  font-size: 36px;
+}
+
+.search-icon {
+  background-color: red ;
+  padding: 10px;
+  border-radius: 70%;
+
+}

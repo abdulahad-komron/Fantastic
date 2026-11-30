@@ -1,0 +1,585 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Montserrat, Arial, sans-serif;
+  background-color: white;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+ul {
+  list-style: none;
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  background-color: white;
+  padding: 30px 160px 0;
+  width: 1200px;
+  margin: auto;
+}
+
+.header-top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  width: 100%;
+  margin: 30px auto 0;
+  border: none;
+  height: 1px;
+  background: #e3e3e3;
+}
+
+.nav {
+  margin-top: 25px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.menu-item {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-link:hover {
+  color: #d93a3a;
+}
+
+.menu-link-active {
+  color: #d93a3a;
+}
+
+.menu-details {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 160px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  padding: 10px 0;
+  text-align: left;
+  z-index: 10;
+}
+
+.dropdown-empty {
+  height: 60px;
+}
+
+.dropdown-link {
+  display: block;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dropdown-link:hover {
+  color: #d93a3a;
+}
+.header-img {
+  background-image: url(img/080c7bd0f56aa4cb8c0c8fac2ec73e3140130474.png);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: white;
+}
+.img-name {
+  text-align: center;
+}
+.feature1 {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 100px 60px 0;
+}
+
+.feature {
+  width: 250px;
+  text-align: center;
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 25px 0 15px;
+}
+
+.feature-text {
+  font-size: 14px;
+  color: #555555;
+}
+.arrivals {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 100px 80px;
+}
+
+.arrivals-info {
+  width: 500px;
+}
+
+.arrivals-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+.arrivals-text {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.arrivals-button {
+  display: inline-block;
+  padding: 18px 45px;
+  background-color: #e04f5a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.arrivals-img {
+  width: 615px;
+  height: 352px;
+  object-fit: cover;
+}
+
+.img2 {
+  padding: 0 80px 100px;
+  text-align: center;
+}
+
+.img2-title {
+  display: inline-block;
+  font-size: 36px;
+  font-weight: 800;
+  color: #000000;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e04f5a;
+  margin-bottom: 60px;
+}
+
+.img2-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.img2-card {
+  width: 350px;
+}
+
+.img2-img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.img2-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d2130;
+  margin: 30px 0 15px;
+}
+
+.img2-job {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.img2-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+.img3{
+  padding: 60px 0;
+  text-align: center;
+}
+.offer {
+  width: 1200px;
+  height: 390px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  background: url("img/199ff524386007d472079d7834701f4e609892e7\ \(1\).png") ;
+background-size: cover;
+background-position: center;
+
+  color: #ffffff;
+  text-align: left;
+}
+
+.offer-left {
+  width: 740px;
+  padding-left: 90px;
+}
+
+.offer-number {
+  font-size: 220px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.offer-text {
+  font-size: 16px;
+}
+
+.offer-right {
+  width: 380px;
+}
+
+.offer-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.offer-desc {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+.btn-orange {
+  background-color: #f2552c;
+  display: inline-block;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 18px 25px;
+}
+
+.btn-orange:hover {
+  background: #d44420;
+}
+.popular {
+  background: black;
+  padding: 50px 0;
+  color: #ffffff;
+}
+
+.popular-inner {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.popular-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.popular-list {
+  display: flex;
+  gap: 20px;
+}
+
+.popular-item {
+  width: 285px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.popular-img {
+  width: 30px;
+  height:30px;
+  border-radius: 30px;
+}
+
+.popular-text {
+  font-size: 14px;
+  width: 210px;
+}
+.footer {
+  padding: 80px 0 40px;
+}
+
+.footer-inner {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-left {
+  width: 720px;
+}
+
+.footer-columns {
+  display: flex;
+}
+
+.footer-col {
+  width: 240px;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.footer-link {
+  display: block;
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 15px;
+}
+
+.footer-link:hover {
+  color: #d93a3a;
+}
+
+.footer-shipping {
+  margin-top: 45px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #555555;
+}
+
+.footer-contact {
+  width: 420px;
+}
+
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px 20px;
+  margin-top: 40px;
+}
+
+.contact-item {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.copyright {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaaaaa;
+}
+@media (max-width: 768px){
+
+    .header{
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 10px 0;
+        margin: 0;
+    }
+
+    .header-top{
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .menu{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .menu-item{
+        padding-bottom: 0;
+    }
+
+    .header-img{
+        height: 250px;
+        font-size: 18px;
+    }
+
+    .feature1{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 50px 20px 0;
+    }
+
+    .feature{
+        width: 100%;
+    }
+
+    .arrivals{
+        flex-direction: column;
+        gap: 30px;
+        padding: 50px 20px;
+    }
+
+    .arrivals-info{
+        width: 100%;
+    }
+
+    .arrivals-title{
+        font-size: 24px;
+    }
+
+    .arrivals-img{
+        width: 250px;
+        height: auto;
+    }
+
+    .img2{
+        padding: 0 20px 50px;
+    }
+
+    .img2-title{
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .img2-list{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .img2-card{
+        width: 100%;
+    }
+
+    .img2-img{
+        width: 200px;
+        height: auto;
+    }
+
+    .offer{
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .offer-left{
+        width: 100%;
+        padding: 0;
+    }
+
+    .offer-number{
+        font-size: 100px;
+    }
+
+    .offer-right{
+        width: 100%;
+    }
+
+    .offer-title{
+        font-size: 25px;
+    }
+
+    .popular-inner{
+        width: auto;
+        margin: 0 20px;
+    }
+
+    .popular-list{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .popular-item{
+        width: 100%;
+    }
+
+    .popular-text{
+        width: auto;
+    }
+
+    .footer-inner{
+        width: auto;
+        margin: 0 20px;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .footer-left{
+        width: 100%;
+    }
+
+    .footer-columns{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-col{
+        width: 100%;
+    }
+
+    .footer-contact{
+        width: 100%;
+    }
+
+    .contact-list{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-item{
+        width: 100%;
+    }
+
+}
