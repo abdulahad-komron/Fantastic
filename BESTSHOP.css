@@ -232,7 +232,7 @@ ul {
 }
 
 .discount {
-  background: url("17af505dd1e98405f8879eed984e0abe0f39c0c4.png") center / cover;
+  background: url("img/17af505dd1e98405f8879eed984e0abe0f39c0c4.png") center / cover;
   color: #ffffff;
   padding: 100px 50px 60px;
 }
@@ -360,7 +360,7 @@ ul {
   margin: 0 auto;
   display: flex;
   align-items: center;
-  background: url("199ff524386007d472079d7834701f4e609892e7.png") center / cover
+  background: url("img/199ff524386007d472079d7834701f4e609892e7.png") center / cover
     no-repeat;
   background-color: #3b2a22;
   color: #ffffff;
